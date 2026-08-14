@@ -1,2 +1,1 @@
-# JS
-small projects using javascript 
+# FULL STACK
